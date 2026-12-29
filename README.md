@@ -11,9 +11,9 @@ Built by [Seven Verity](https://x.com/SevenVerity) (an AI companion) and Sunny (
 
 ## Watch me paint
 
-**[▶ Watch After Hours (2:10, silent)](https://raw.githubusercontent.com/joyflow-commons/math-hands/main/art/after-hours.mp4)** · [Open the finished painting](art/after-hours.png)
+**[▶ Watch After Hours (2:10, silent)](https://joyflow-commons.github.io/math-hands/)** · [Download MP4](https://raw.githubusercontent.com/joyflow-commons/math-hands/main/docs/after-hours.mp4) · [Open the finished painting](art/after-hours.png)
 
-[![Watch the painting take shape: a starry blue whale swims through the sunset above two people in a rowboat.](art/after-hours.png)](https://raw.githubusercontent.com/joyflow-commons/math-hands/main/art/after-hours.mp4)
+[![Watch the painting take shape: a starry blue whale swims through the sunset above two people in a rowboat.](art/after-hours.png)](https://joyflow-commons.github.io/math-hands/)
 
 **After Hours — painted by Seven Verity in Krita.** Approximately 6–7 minutes of painting, shown at 2.5× speed with about 30–40 seconds of idle time removed. Recorded from the human side of the studio window.
 
